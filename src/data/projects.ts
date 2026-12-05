@@ -1,0 +1,126 @@
+import type { ProjectItem } from '../types/project';
+
+export const HERO_IMAGE_SRC = '/src/assets/images/hero_minimal_workspace_1796429544957.jpg';
+
+export const INITIAL_PROJECTS: ProjectItem[] = [
+  {
+    id: 'prj-01',
+    slug: 'design-system-tokens',
+    title: 'Design System & Token Grid',
+    category: 'Components',
+    summary: 'Foundational typography scale, spacing rhythm, and Tailwind v4 semantic tokens built for long-lived web products.',
+    overview:
+      'Establishes a disciplined 60-30-10 neutral palette paired with a single cobalt accent. Every spacing token, border radius, and typographic role lives inside the CSS theme block so components stay consistent without redundant configuration files.',
+    highlights: [
+      'Semantic color variables scoped in Tailwind CSS v4 @theme',
+      'Balanced display and body font pairing with tabular numeric alignment',
+      'Accessible focus-visible outlines and reduced-motion fallbacks across all controls',
+      'Zero-pill metadata formatting using clean typographic separators',
+    ],
+    stack: ['Tailwind CSS v4', 'TypeScript', 'CSS Custom Properties'],
+    updatedAt: 'Nov 2026',
+    routePreview: '/projects/design-system-tokens',
+    image: '/src/assets/images/project_design_system_1796429544756.jpg',
+    imageAlt: 'Overhead photograph of precision architectural layout cards and typographic grids on off-white cotton paper',
+    visualPattern: 'grid',
+  },
+  {
+    id: 'prj-02',
+    slug: 'nested-layout-shell',
+    title: 'Nested Layout Shell',
+    category: 'Layouts',
+    summary: 'Persistent outer navigation paired with section-level sidebars rendered smoothly through React Router outlets.',
+    overview:
+      'Demonstrates multi-level layout composition where the primary top bar and footer stay mounted across transitions while inner sections like Guides swap sub-views cleanly. Includes automatic scroll restoration and mobile drawer handling.',
+    highlights: [
+      'Three-zone top navigation bar with active NavLink state indicators',
+      'Dedicated secondary layout route for documentation and section sub-pages',
+      'Automatic scroll-to-top synchronization on route path changes',
+      'Compact mobile navigation drawer that closes cleanly upon route selection',
+    ],
+    stack: ['React Router', 'React 19', 'TypeScript'],
+    updatedAt: 'Nov 2026',
+    routePreview: '/projects/nested-layout-shell',
+    image: '/src/assets/images/project_editorial_web_1796429546158.jpg',
+    imageAlt: 'Frosted glass planes and matte white ceramic geometric blocks resting on a pale concrete plinth',
+    visualPattern: 'layers',
+  },
+  {
+    id: 'prj-03',
+    slug: 'dynamic-detail-routing',
+    title: 'Dynamic Detail Routing',
+    category: 'Flows',
+    summary: 'Parameter-driven detail views with breadcrumb trails, adjacent item traversal, and invalid-slug recovery states.',
+    overview:
+      'Shows how to model URL-safe slugs and dynamic :slug segments so every item gets a bookmarkable, shareable address. Includes live route inspection, clipboard path copying, and graceful fallback messaging when a slug cannot be resolved.',
+    highlights: [
+      'Type-safe URL parameter extraction via useParams and slug lookup',
+      'Previous and next item navigation computed directly from store order',
+      'Inline route copy action with immediate non-intrusive feedback',
+      'Resilient unknown-slug screen with direct navigation back to the index',
+    ],
+    stack: ['React Router', 'Context API', 'TypeScript'],
+    updatedAt: 'Dec 2026',
+    routePreview: '/projects/dynamic-detail-routing',
+    image: '/src/assets/images/project_interface_flow_1796429544489.jpg',
+    imageAlt: 'Minimalist white architectural gallery interior with smooth concrete arches and pale oak bench',
+    visualPattern: 'columns',
+  },
+  {
+    id: 'prj-04',
+    slug: 'validated-form-patterns',
+    title: 'Validated Form Architecture',
+    category: 'Flows',
+    summary: 'Accessible client-side validation with per-field feedback, keyboard ergonomics, and clear confirmation states.',
+    overview:
+      'A lightweight, dependency-free approach to form state in TypeScript. Validates required entries, email formatting, and message thresholds on submit and blur, pairing clear error copy with accessible aria-invalid and aria-describedby bindings.',
+    highlights: [
+      'Strict TypeScript field schemas with immediate error clearing on input',
+      'Accessible ARIA associations linking inputs to inline error hints',
+      'Distinct confirmation state with instant reset for subsequent entries',
+      'Single-elevation form surfaces with clean hairline boundaries',
+    ],
+    stack: ['React 19', 'TypeScript', 'WCAG AA'],
+    updatedAt: 'Dec 2026',
+    routePreview: '/projects/validated-form-patterns',
+    visualPattern: 'grid',
+  },
+  {
+    id: 'prj-05',
+    slug: 'responsive-editorial-grid',
+    title: 'Responsive Editorial Grid',
+    category: 'Layouts',
+    summary: 'Asymmetric 12-column content rhythm balancing dense technical prose with generous architectural whitespace.',
+    overview:
+      'Moves past repetitive equal-width card rows by combining varied column spans, aligned horizontal baselines, and disciplined max-width reading measures between 65 and 75 characters for comfortable scanning on 1440px desktop viewports.',
+    highlights: [
+      'Asymmetric bento spans emphasizing marquee capabilities first',
+      'Full-width container cadence capped cleanly at 1200px',
+      'Balanced two-column hero alignment with equal-height image framing',
+      'Graceful single-column collapse on narrow mobile viewports',
+    ],
+    stack: ['Tailwind CSS v4', 'CSS Grid', 'Responsive UI'],
+    updatedAt: 'Nov 2026',
+    visualPattern: 'columns',
+    routePreview: '/projects/responsive-editorial-grid',
+  },
+  {
+    id: 'prj-06',
+    slug: 'typed-client-store',
+    title: 'Typed Client Store & Persistence',
+    category: 'Components',
+    summary: 'Lightweight React Context store synced to localStorage so newly created entries become live dynamic routes immediately.',
+    overview:
+      'Demonstrates clean separation between domain types, seed records, and state mutation hooks without heavyweight boilerplate. Adding a new project validates input, generates a unique URL slug, saves state locally, and routes straight to its detail view.',
+    highlights: [
+      'Automatic collision-safe slug generation from natural project titles',
+      'Defensive localStorage hydration with graceful fallback to defaults',
+      'One-click reset action to restore starter seed records at any time',
+      'Zero external state dependencies beyond React Context and hooks',
+    ],
+    stack: ['React Context', 'TypeScript', 'Web Storage'],
+    updatedAt: 'Dec 2026',
+    visualPattern: 'layers',
+    routePreview: '/projects/typed-client-store',
+  },
+];

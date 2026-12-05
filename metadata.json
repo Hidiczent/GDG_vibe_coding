@@ -1,0 +1,6 @@
+{
+  "name": "ReactWeb",
+  "description": "A crisp minimal multi-page web application starter built with React, TypeScript, Tailwind CSS, and React Router.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
